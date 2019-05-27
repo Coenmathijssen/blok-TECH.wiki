@@ -1,0 +1,2 @@
+# Privacy en bescherming van data
+Mijn gebruikersgroep is een gevoelige groep. De gegevens die zij de app toevertrouwen zijn uiterst gevoelig en hier zal ik dan ook zorgvuldig mee om moeten gaan. Ik wil de data opgeslagen in de database gaan beveiligen met encryptie. Zodat deze gegevens erg moeilijk worden om te stelen. Alleen wij hebben namelijk de encryptie sleutel. Deze informatie zal via de app gedeeld worden tijdens het inlogscherm.
