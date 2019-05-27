@@ -16,17 +16,13 @@ Voor de usability test ga ik een aantal taken voorleggen die een klasgenoot moet
 _Stel je even voor: jij bent iemand met een beperking. Jij bent opzoek naar vriendschap, zowel liefde. Je hebt deze app net geïnstalleerd om te bekijken of dit iets is wat je verder kan helpen._ 
 
 #### Vragen
-Ik wil deze persoon liken, hoe doe ik dat?
+**_Ik wil deze persoon liken, hoe doe ik dat?_**
 
 
 **_Deze persoon heeft jou vervolgens terug geliked, hoe chat ik met diegene?_**
 
+**_Hoe bekijk ik mijn matches?_** 
 
-Hoe bekijk ik mijn matches?
-- 
+**_Hoe kan ik mijn matches videobellen?_**
 
-Hoe kan ik mijn matches videobellen?
--
-
-Hoe pas ik mijn persoonlijke informatie aan en naar wie ik op zoek ben?
--
+**_Hoe pas ik mijn persoonlijke informatie aan en naar wie ik op zoek ben?_**
