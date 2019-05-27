@@ -19,7 +19,7 @@ _Stel je even voor: jij bent iemand met een beperking. Jij bent opzoek naar vrie
 Ik wil deze persoon liken, hoe doe ik dat?
 
 
-_*Deze persoon heeft jou vervolgens terug geliked, hoe chat ik met diegene?*_
+**_Deze persoon heeft jou vervolgens terug geliked, hoe chat ik met diegene?_**
 
 
 Hoe bekijk ik mijn matches?
