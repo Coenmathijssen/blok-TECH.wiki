@@ -13,11 +13,33 @@ filenames).
 ## Usability test 
 Voor de usability test ga ik een aantal taken voorleggen die een klasgenoot moet uitvoeren. Hierbij ga ik het gedrag van mijn klasgenoot en de aanrakingen op het scherm vastleggen om erachter te komen of er nog iteraties doorgevoerd moeten worden in het statische prototype. Vervolgens kan ik deze doorvoeren in mijn ontwerp.
 
-Ik heb mijn usability test uitgevoerd bij Lars, Kevin en Olaf van TECH 4.
+#### 1. Doel van de test
+- Snapt de gebruiker wat de app doet?
+- Kan de gebruiker zijn berichten en matches vinden?
+- Kan de gebruiker makkelijk wijzigen wie hij zelf is en wie hij zoekt?
 
+#### 2. Aannames gebruikers
+Ik denk dat de connectie tussen de onderste menubalk en de bovenste menubalk niet goed wordt gemaakt. Daarnaast denk ik dat de gebruiker niet door heeft dat er een verband is tussen deze twee. Ook denk ik dat de gebruiker moeite gaat hebben met zijn profiel wijzigen.
+
+#### 3. Onderzoeksvragen
+- Welk gevoel krijgt de gebruiker bij de app?
+- Voor wie denkt de gebruiker dat de app is bedoeld?
+- Zijn er irritaties / verbeteringen waar de gebruiker aan kan denken?
+- Is alles logisch ingedeeld voor de gebruiker?
+
+#### 4.1 Hoe ziet het model er uit? Beschrijf applicatie.
+I'm down is een dating app voor mensen met een mentale of fysieke beperking. Met de app kan gezocht worden naar liefde, vriendschap of een community. De app matcht jouw persoonlijkheid met dat van een ander door middel van een questionnaire en een karaktertest. Met de app kan je chatten, maar ook video's sturen, gifjes sturen en videobellen.
+
+#### 4.2 Hoe ziet de onderzoeksomgeving eruit?
+Rustige omgeving, goed verlicht, veel tijd.
+
+#### 4.3 Wie zijn de testpersonen? 
+Ik heb mijn usability test uitgevoerd bij Lars, Kevin en Olaf van TECH 4. Dit zijn allemaal technisch aangelegde personen en zijn allemaal op zoek naar een nieuwe liefde.
+
+
+#### 5. Scenario en vragen
 _Stel je even voor: jij bent iemand met een beperking. Jij bent opzoek naar vriendschap, zowel liefde. Je hebt deze app net geïnstalleerd om te bekijken of dit iets is wat je verder kan helpen._ 
 
-### Vragen
 **_Ik wil deze persoon liken, hoe doe ik dat?_**
 
 **_Deze persoon heeft jou vervolgens terug geliked, hoe chat ik met diegene?_**
@@ -28,7 +50,7 @@ _Stel je even voor: jij bent iemand met een beperking. Jij bent opzoek naar vrie
 
 **_Hoe pas ik mijn persoonlijke informatie aan en naar wie ik op zoek ben?_**
 
-### Belangrijke feedback die ik eruit heb gehaald
+#### 6. Conclusies: bbelangrijke feedback die ik eruit heb gehaald
 - Het is aanstootgevend om de beperking 'de ziekte van...' te noemen, dit mag vriendelijker.
 - De tekst van de navigatiebalk bovenin het scherm moet iets groter. Één testpersoon dacht op het eerste gezicht dat er alleen een onderste navigatiebalk was.
 - De algehele flow van de webapp is logisch en alle testpersonen wisten in korte tijd de verschillende schermen te vinden om een taak uit te voeren.
