@@ -28,6 +28,7 @@
 - Bij deze doelgroep is het waarborgen van privacy en goed beveiligen van gegevens uiterst belangrijk. Hier moet mijn app dan ook zorgvuldig mee omgaan en dit moet helder gecommuniceerd worden naar de gebruikers.
 - Uit mijn competitive analysis komt voort dat mijn gebruikersgroep in veel gevallen niet alleen opzoek is naar vriendschap, maar ook naar andere vormen van relaties (zoals vriendschap). Dit kan mijn app ook gaan ondersteunen.
 - Naast regulier chatten, hecht mijn gebruikersgroep ook waarde aan andere vormen van interactie, zoals het sturen van gifjes of videobellen. 
+- Een groot deel van mijn gebruikers heeft weinig ervaring met daten. Daarom is het een goed idee om af en toe datingtips te geven om de gebruikers meer zelfvertrouwen te geven en succesvoller te laten zijn in het chatten / daten. Het is een goed idee om dagelijks een datingtip te geven wanneer de gebruiker in het chat overview scherm zit.
 
 ## User intentions
 
