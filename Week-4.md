@@ -13,9 +13,11 @@ filenames).
 ## Usability test 
 Voor de usability test ga ik een aantal taken voorleggen die een klasgenoot moet uitvoeren. Hierbij ga ik het gedrag van mijn klasgenoot en de aanrakingen op het scherm vastleggen om erachter te komen of er nog iteraties doorgevoerd moeten worden in het statische prototype. Vervolgens kan ik deze doorvoeren in mijn ontwerp.
 
+Ik heb mijn usability test uitgevoerd bij Lars, Kevin en Olaf van TECH 4.
+
 _Stel je even voor: jij bent iemand met een beperking. Jij bent opzoek naar vriendschap, zowel liefde. Je hebt deze app net geïnstalleerd om te bekijken of dit iets is wat je verder kan helpen._ 
 
-#### Vragen
+### Vragen
 **_Ik wil deze persoon liken, hoe doe ik dat?_**
 
 **_Deze persoon heeft jou vervolgens terug geliked, hoe chat ik met diegene?_**
@@ -25,6 +27,13 @@ _Stel je even voor: jij bent iemand met een beperking. Jij bent opzoek naar vrie
 **_Hoe kan ik mijn matches videobellen?_**
 
 **_Hoe pas ik mijn persoonlijke informatie aan en naar wie ik op zoek ben?_**
+
+### Belangrijke feedback die ik eruit heb gehaald
+- Het is aanstootgevend om de beperking 'de ziekte van...' te noemen, dit mag vriendelijker.
+- De tekst van de navigatiebalk bovenin het scherm moet iets groter. Één testpersoon dacht op het eerste gezicht dat er alleen een onderste navigatiebalk was.
+- De algehele flow van de webapp is logisch en alle testpersonen wisten in korte tijd de verschillende schermen te vinden om een taak uit te voeren.
+- De videobelfunctie staat logisch bij de chatgesprekken.
+- Het verticale swipen is onlogisch en wordt in de praktijk vrijwel nooit toegepast. Dit verwart de gebruikers. Het swipen door de verschillende matches moet dus horizontaal gebeuren.
 
 ## Requirements list met behulp van de MoSCoW-methode
 
