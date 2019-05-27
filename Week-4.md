@@ -25,3 +25,17 @@ _Stel je even voor: jij bent iemand met een beperking. Jij bent opzoek naar vrie
 **_Hoe kan ik mijn matches videobellen?_**
 
 **_Hoe pas ik mijn persoonlijke informatie aan en naar wie ik op zoek ben?_**
+
+## Requirements list met behulp van de MoSCoW-methode
+
+#### Must haves
+- De functionaliteit om een persoon te blokkeren/de-blokkeren bij de detailpagina van zijn/haar account. Dit omdat andere gebruikers iemand kunnen benaderen met verkeerde bedoelingen. Het moet dus mogelijk zijn om met een toggle al het contact over en weer te blokkeren.
+- Bij het invullen van jouw ideale match is het belangrijk dat de gebruiker kan aangeven naar welke beperking(en) hij/zij zoekt. Dit zal gaan werken in de vorm van een dropdown met alfabetisch georganiseerde beperkingen. Wellicht kan hier ook een zoekfunctie in verwerkt worden. Het aangeven hiervan zal niet verplicht worden. Dit is een USP waardoor deze doelgroep mijn app gaat gebruiken. Daarom is het ook noodzakelijk dat je kan filteren op beperking.
+
+#### Should haves
+- Met een karaktermatch is de kans op een succesvolle match een stuk groter. Daarom zou het erg fijn zijn om deze feature in mijn webapp te verwerken. In je profiel kan je aangeven naar wie je op zoek bent en wie jij zelf bent. Dit zullen twee formulieren zijn met de basic informatie. Maar je zult ook karaktereigenschappen moeten aangeven, zoals of je introvert of extrovert bent. Naar aanleiding van deze eigenschappen zul je matchende profielen tegenkomen.
+- Mijn gebruikersgroep heeft een beperking en daardoor zal een groot aantal gebruikers moeite hebben met foutloos typen. Daarom is een autocorrect functie binnen de gesprekken een goed idee. Het vermindert frustratie bij een hoop gebruikers en zorgt voor vloeiende communicatie. Deze autocorrect zal constant een aantal woorden als suggestie geven als volgende woord en fout getypte woorden automatisch corrigeren.
+- Uit mijn onderzoek kwam voort dat een groot deel van mijn gebruikersgroep niet alleen op zoek gaat naar liefdesrelaties, maar ook naar vriendschappen en community's. Daarom zou het goed zijn als mijn app een apart scherm heeft waarbij alle actieve community chats in een lijst staan met een mogelijkheid om verschillende community's te zoeken / creëeren.
+
+#### Could haves
+Uit mijn onderzoek kwam voort dat mijn doelgroep het liefst niet alleen met tekst wil communiceren. Het is spannender en diverser wanneer er meer vormen van communicatie mogelijk is. Zoals een mogelijkheid tot video's en gifjes te sturen en te videobellen. De app is nog steeds goed bruikbaar zonder deze functies en het is niet de belangrijkste feature van deze app, maar het zou de user experience wel verbeteren.
