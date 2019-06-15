@@ -43,3 +43,17 @@ Elke editor heeft zijn voor- en nadelen, maar over het algemeen zijn ze heel ver
 ### Thema van de editor
 Na het proberen van een aantal thema's is mijn keuze uiteindelijk gevallen op het 'City Lights blue theme'. Ik vind de blauwe toon in combinatie met de zwarte achtergrond erg prettig lezen en de syntax highlighting is duidelijk en overzichtelijk. Kleurcombinaties van andere thema's bleken na een dag gebruik toch minder prettig voor het oog dan deze. Maar met de enorme hoeveelheid thema's, zal ik binnenkort weer overstappen op iets anders.
 <img width="1000" alt="Screenshot 2019-06-15 at 18 32 08" src="https://user-images.githubusercontent.com/43337909/59553881-fbe06200-8f9b-11e9-9ca6-665434e0f1b4.png">
+
+### Packages 
+Na het installeren van een aantal packages, werd de editor een stuk fijner in gebruik. Ik ben nog lang niet klaar met het uitproberen en installeren van editors, maar deze zijn in ieder geval een must. 
+- A file icon: icoontjes bij de verschillende soorten files in je file tree. Zorgt voor een stuk meer overzicht.
+- AutoFileName: autocompletes bestandnamen
+- Emmet: hiermee kun je razendsnel HTML code schrijven met afkortingen
+- GitGutter: hiermee kun je git diff's zien in gutter
+- GitSavvy: naadloze integratie met Git
+- Gutter Color: laat leuren zien bij de gutters wanneer dit relevant is.
+- LiveReload: zorgt ervoor dat bestanden direct herladen in de browser
+- SASS: Syntax plugin
+- SCSS compiler: compiler van de SCSS bestanden
+- SidebarEnhancements: toevoegingen aan de sidebar (bestanden, folders)
+- SublimeLinter: linter frame voor Sublime
