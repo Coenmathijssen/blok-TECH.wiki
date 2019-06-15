@@ -9,7 +9,12 @@ In dit hoofdstuk ga ik deze editors onderzoeken om tot een keuze te komen.
 ## Atom
 <img width="200" alt="Screenshot 2019-06-04 at 22 56 21" src="https://user-images.githubusercontent.com/43337909/59553097-40660080-8f90-11e9-98a2-39d2c7935ca9.png">
 <br></br>
-- [Link](https://atom.io/)
+- https://atom.io/
+- Ontwikkelaar: Git
+- Platformen: Windows, Linux, OSX
+- Prijs: €0,-
+
+Atom werd in 2014 door Git gelanceerd en wordt beschreven als een erg 'hackable' editor. Dit is mede de reden waarom het in korte tijd een populaire editor is geworden. Met Atom is het mogelijk om extra features toe te voegen via packages, die ook allemaal op Github gehost zijn. Er zijn een enorm aantal themes en packages beschikbaar. Een probleem is dat Atom's kale versie vrijwel niks heeft en dat het moeilijk is om in het begin uit te zoeken welke packages je nodig gaat hebben. Een pluspunt van Atom is dat je bestanden kan verslepen en droppen in de tree view. Daarnaast is er een naadloze integratie met Git, doordat de ontwikkelaar dezelfde naam draagt. Een ander groot pluspunt is de enorme aanpasbaarheid van Atom: alle instellingen zijn te overschrijven op een relatief makkelijk manier. Qua snelheid valt Atom af en toe een beetje tegen. Soms is het openen van bestanden en snel wisselen tussen tabs niet volledig smooth, wat in de loop van tijd toch begint te irriteren. Dit is een belangrijk punt voor mij.
 
 
 # Wat heb ik gekozen?
