@@ -7,8 +7,7 @@ Als developer is het kiezen van een goede code editor misschien wel één van de
 In dit hoofdstuk ga ik deze editors onderzoeken om tot een keuze te komen. 
 
 ## Atom
-<img width="200" alt="Atom" src="https://user-images.githubusercontent.com/43337909/59553097-40660080-8f90-11e9-98a2-39d2c7935ca9.png">
-__________
+![atom-4-logo-png-transparent](https://user-images.githubusercontent.com/43337909/59553460-938e8200-8f95-11e9-9b78-f387bfd8e711.png)
 <br></br>
 - https://atom.io/
 - Ontwikkelaar: Git
