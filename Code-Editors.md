@@ -19,7 +19,7 @@ Atom werd in 2014 door Git gelanceerd en wordt beschreven als een erg 'hackable'
 ## Visual Studio Code
 ![visualstudio](https://user-images.githubusercontent.com/43337909/59553566-c8e79f80-8f96-11e9-930a-91d6b0434b4b.png)
 <br></br>
-- (website)https://code.visualstudio.com/
+- (website)[https://code.visualstudio.com/]
 - Ontwikkelaar: Git
 - Platformen: Windows, Linux, OSX
 - Prijs: €0,-
