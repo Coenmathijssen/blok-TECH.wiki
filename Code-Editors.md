@@ -58,7 +58,7 @@ Na het installeren van een aantal packages, werd de editor een stuk fijner in ge
 - SidebarEnhancements: toevoegingen aan de sidebar (bestanden, folders)
 - SublimeLinter: linter frame voor Sublime
 <br></br>
-<img width="603" alt="Screenshot 2019-06-16 at 13 22 43" src="https://user-images.githubusercontent.com/43337909/59563422-37ca0480-903a-11e9-9a80-bc6c70a8c785.png">
+<img width="600" alt="Screenshot 2019-06-16 at 13 26 36" src="https://user-images.githubusercontent.com/43337909/59563430-6942d000-903a-11e9-82ef-317fa142c8d0.png">
 
 #### Bronnen
 - [Atom](https://atom.io/)
