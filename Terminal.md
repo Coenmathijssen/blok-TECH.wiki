@@ -35,4 +35,8 @@ ZSH heeft een hoop features die bash niet heeft. Deze kunnen heel complex worden
 Na een aantal thema's te hebben geprobeerd kwam ik er toch op uit dat ik het robbyrussell thema het meest prettig vond. Dit heb ik in combinatie met iTem2 en zorgt voor dit resultaat:
 <img width="682" alt="Screenshot 2019-06-16 at 14 21 30" src="https://user-images.githubusercontent.com/43337909/59564044-369cd580-9042-11e9-80e6-e3f8bad7972a.png">
 
+#### Bronnen
+- [Stack abuse](https://stackabuse.com/zsh-vs-bash/)
+- [SunlightMedia](https://sunlightmedia.org/bash-vs-zsh/)
+- [Superuser](https://superuser.com/questions/144666/what-is-the-difference-between-shell-console-and-terminal)
 
