@@ -68,8 +68,8 @@ Als we alles op een rijtje zetten, is ESLint de duidelijke winnaar. Het is het m
 
 #### Bronnen
 
-[JSHint](https://jshint.com/)
-[JSLint](https://www.jslint.com/)
-[ESLint](https://eslint.org/)
-[Codeburst](https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49)
-[Sitepoint](https://www.sitepoint.com/comparison-javascript-linting-tools/)
+- [JSHint](https://jshint.com/)
+- [JSLint](https://www.jslint.com/)
+- [ESLint](https://eslint.org/)
+- [Codeburst](https://codeburst.io/javascript-linting-tools-comparison-ebcb4aa23c49)
+- [Sitepoint](https://www.sitepoint.com/comparison-javascript-linting-tools/)
