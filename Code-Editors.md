@@ -57,3 +57,10 @@ Na het installeren van een aantal packages, werd de editor een stuk fijner in ge
 - SCSS compiler: compiler van de SCSS bestanden
 - SidebarEnhancements: toevoegingen aan de sidebar (bestanden, folders)
 - SublimeLinter: linter frame voor Sublime
+
+#### Bronnen
+- [Atom](https://atom.io/)
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Sublime Text](https://www.sublimetext.com/)
+- [Code Academy](https://news.codecademy.com/visual-studio-code-sublime-text/)
+- [Code Mentor](https://www.codementor.io/mattgoldspink/best-text-editor-atom-sublime-vim-visual-studio-code-du10872i7)
