@@ -20,3 +20,7 @@ Zo ziet dit eruit in mijn terminal:
 
 Zo ziet mijn commit history eruit in mijn repository:
 ![Screenshot 2019-06-16 at 14 45 53](https://user-images.githubusercontent.com/43337909/59564310-7913e180-9045-11e9-902c-10df68d3873e.png)
+
+#### Bronnen
+- [GitHub](https://github.com/)
+- [HowToGeek](https://www.howtogeek.com/180167/htg-explains-what-is-github-and-what-do-geeks-use-it-for/)
